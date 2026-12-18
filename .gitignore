@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code history
+.history/
+
+# Virtual environments
+venv/
+env/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# IDE files
+.vscode/
